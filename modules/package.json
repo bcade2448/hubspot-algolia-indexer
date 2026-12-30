@@ -1,0 +1,17 @@
+{
+  "name": "hubspot-algolia-indexer",
+  "version": "1.0.0",
+  "description": "Syncs HubSpot CMS pages and blog posts to an Algolia search index.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "index": "node algolia-index.js"
+  },
+  "dependencies": {
+    "algoliasearch": "^5.49.2"
+  }
+}
